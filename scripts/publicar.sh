@@ -90,7 +90,7 @@ while IFS= read -r ref; do
     total=$((total + 1))
 done < <(ostree --repo="$repo" refs)
 [ "$total" -ge 2 ] || { echo "só $total ref no repositório" >&2; exit 1; }
-flatpak repo --branches "$repo" | grep -q "app/$id/x86_64/$ramo"
+grep -q "app/$id/x86_64/$ramo" <<<"$(flatpak repo --branches "$repo")"
 
 rm -rf "$site"
 mkdir -p "$site"
