@@ -4,6 +4,13 @@ Formato do [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
 ## [Unreleased]
 
+## [4.6.1-1] - 2026-12-22
+
+### Changed
+
+- Assinador Serpro 4.6.1. O Serpro tirou do ar o instalador da 4.6.0, e por isso
+  instalações novas falhavam.
+
 ### Added
 
 - O release avisa a FlatPark, que passa a publicar a versão testada em minutos.
